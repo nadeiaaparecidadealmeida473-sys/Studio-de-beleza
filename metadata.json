@@ -1,0 +1,6 @@
+{
+  "name": "Studio de Beleza",
+  "description": "Salão de beleza focado em cuidado personalizado, autoestima e bem-estar. Avaliação 4,9 estrelas com 97 avaliações. Agende seu horário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
